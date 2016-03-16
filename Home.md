@@ -1,0 +1,1 @@
+我哋既 target customer 係中產，所以起咗個英文名：Local Green
