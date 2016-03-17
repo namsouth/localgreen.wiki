@@ -2,6 +2,7 @@ week 1 - farmers upload and share crop information
 
 week 2 - consumer follow and place order 
 
+有個位可以比農家同用家收集和發放資料
 
 先從用家的覺角諗下，有什麼資料要交換，
 
