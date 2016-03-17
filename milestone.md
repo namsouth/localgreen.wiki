@@ -1,6 +1,6 @@
-week 1 - farmers upload and share crop information 
+**Week 1** - farmers upload and share crop information 
 
-week 2 - consumer follow and place order 
+**Week 2** - consumer follow and place order 
 
 有個位可以比農家同用家收集和發放資料
 
